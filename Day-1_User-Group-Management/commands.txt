@@ -1,0 +1,35 @@
+# Day 1 - User and Group Management Commands (sujandurai)
+
+# 1. Verify environment and required utilities
+whoami
+id
+openssl version
+for tool in useradd groupadd chpasswd chage getent; do
+    command -v "$tool"
+done
+
+# 2. Backup system account files into a root-only directory
+sudo install -d -m 700 /root/account_backups
+sudo cp -a /etc/passwd /etc/group /etc/shadow /etc/gshadow /root/account_backups/
+sudo ls -la /root/account_backups
+
+# 3. Preview scripts safely before applying changes
+chmod +x ./user_management.sh ./password_management.sh
+./user_management.sh --dry-run
+./password_management.sh --dry-run
+
+# 4. Run provisioning scripts (requires sudo)
+sudo ./user_management.sh
+sudo ./password_management.sh
+
+# 5. Verify groups, users, home directories, and shells
+getent group developers testers devops support hr finance sales marketing designers analysts
+getent passwd dev01 test01 ops01
+id dev01
+ls -ld /home/dev01
+
+# 6. Verify password ageing policy
+sudo chage -l dev01
+
+# 7. Confirm idempotency (should skip existing groups/users)
+sudo ./user_management.sh

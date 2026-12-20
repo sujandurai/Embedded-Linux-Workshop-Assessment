@@ -1,0 +1,35 @@
+# Day 2 - APT and DPKG Package Management Commands (sujandurai)
+
+# Task 1: Check package installation status
+dpkg -s tree
+dpkg -s tree | grep -E '^(Package|Status|Version):'
+
+# Task 2: Install or verify the package via APT
+sudo apt update
+sudo apt install tree
+
+# Task 3: Display detailed package metadata
+apt show tree
+
+# Task 4: Inspect version and repository priority
+apt policy tree
+
+# Task 5: List files installed by the package
+dpkg -L tree
+dpkg -L tree | grep '/bin/'
+dpkg -L tree | grep '/doc/'
+dpkg -L tree | grep '/man/'
+
+# Task 6: Confirm file ownership and binary version
+dpkg -S /usr/bin/tree
+ls -l /usr/bin/tree
+tree --version
+
+# Task 7: Query, check upgradability, remove, and verify removal
+dpkg-query -W -f='Installed Version: ${Version}\n' tree
+apt list --upgradable 2>/dev/null | grep '^tree/' || true
+sudo apt remove tree
+hash -r
+dpkg -s tree || true
+command -v tree || echo "tree is not installed"
+ls -l /usr/bin/tree || true

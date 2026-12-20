@@ -1,0 +1,25 @@
+# Day 3 - Service Management Commands (sujandurai)
+
+# Task 1: User-level services
+systemctl --user list-unit-files --type=service
+systemctl --user list-unit-files --type=service --state=enabled
+systemctl --user list-units --type=service --state=running
+systemctl --user is-enabled pipewire.service pipewire-pulse.service
+systemctl --user is-active pipewire.service pipewire-pulse.service
+
+# Task 2: System-level services
+systemctl list-unit-files --type=service
+systemctl list-units --type=service --state=running
+systemctl list-unit-files --type=service --state=enabled
+
+# Task 3: Listening TCP/UDP sockets
+ss -tuln
+sudo ss -tulnp
+
+# Task 4: Review specific services
+systemctl list-unit-files cups.service cron.service atd.service
+systemctl status cups.service cron.service atd.service --no-pager
+
+# Task 5: Check failed units and save verification report
+systemctl --failed --no-pager
+systemctl --user --failed --no-pager

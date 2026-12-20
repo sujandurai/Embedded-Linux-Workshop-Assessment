@@ -1,0 +1,23 @@
+# Day 4 - Linux Process Management Commands (sujandurai)
+
+# Task 1: Inspect running user processes (top CPU and memory)
+ps -eo pid,ppid,user,ni,%cpu,%mem,comm --sort=-%cpu | head -n 15
+ps -eo pid,ppid,user,ni,%cpu,%mem,comm --sort=-%mem | head -n 15
+free -h
+
+# Task 2: Identify kernel threads (children of kthreadd, PID 2)
+ps -p 2 -o pid,user,comm
+ps --ppid 2 -o pid,ppid,user,%cpu,%mem,stat,comm | head -n 25
+
+# Task 3: Demonstrate nice / renice / kill safely with a test process
+nice -n 10 sleep 120 &
+TEST_PID=$!
+ps -p "$TEST_PID" -o pid,ni,stat,comm
+renice -n 15 -p "$TEST_PID"
+ps -p "$TEST_PID" -o pid,ni,stat,comm
+kill "$TEST_PID"
+wait "$TEST_PID" 2>/dev/null || true
+
+# Task 4: Generate a full read-only snapshot report
+chmod +x ./process_management.sh
+./process_management.sh > output/process_snapshot.txt

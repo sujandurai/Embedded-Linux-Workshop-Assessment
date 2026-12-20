@@ -1,0 +1,210 @@
+==========================================
+Day 3 Service Management Verification
+Host: sujan-Victus-by-HP-Gaming-Laptop-15-fa1xxx
+User: sujan
+Date: 2026-12-20T21:41:01+05:30
+==========================================
+
+--- Failed System Units ---
+  UNIT                  LOAD   ACTIVE SUB    DESCRIPTION
+● fwupd-refresh.service loaded failed failed Refresh fwupd metadata and update motd
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed.
+
+--- Failed User Units ---
+  UNIT                                                      LOAD   ACTIVE SUB    DESCRIPTION
+● snap.code.code-d40f7827-2565-4eb7-8fbd-34f8bf0d43b8.scope loaded failed failed snap.code.code-d40f7827-2565-4eb7-8fbd-34f8bf0d43b8.scope
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed.
+
+--- Running System Services ---
+  UNIT                          LOAD   ACTIVE SUB     DESCRIPTION
+  accounts-daemon.service       loaded active running Accounts Service
+  avahi-daemon.service          loaded active running Avahi mDNS/DNS-SD Stack
+  bluetooth.service             loaded active running Bluetooth service
+  colord.service                loaded active running Manage, Install and Generate Color Profiles
+  cron.service                  loaded active running Regular background program processing daemon
+  cups-browsed.service          loaded active running Make remote CUPS printers available locally
+  cups.service                  loaded active running CUPS Scheduler
+  dbus.service                  loaded active running D-Bus System Message Bus
+  fwupd.service                 loaded active running Firmware update daemon
+  gdm.service                   loaded active running GNOME Display Manager
+  gnome-remote-desktop.service  loaded active running GNOME Remote Desktop
+  kerneloops.service            loaded active running Tool to automatically collect and submit kernel crash signatures
+  ModemManager.service          loaded active running Modem Manager
+  NetworkManager.service        loaded active running Network Manager
+  polkit.service                loaded active running Authorization Manager
+  power-profiles-daemon.service loaded active running Power Profiles daemon
+  rsyslog.service               loaded active running System Logging Service
+  rtkit-daemon.service          loaded active running RealtimeKit Scheduling Policy Service
+  snapd.service                 loaded active running Snap Daemon
+  switcheroo-control.service    loaded active running Switcheroo Control Proxy service
+  systemd-journald.service      loaded active running Journal Service
+  systemd-logind.service        loaded active running User Login Management
+  systemd-oomd.service          loaded active running Userspace Out-Of-Memory (OOM) Killer
+  systemd-resolved.service      loaded active running Network Name Resolution
+  systemd-timesyncd.service     loaded active running Network Time Synchronization
+  systemd-udevd.service         loaded active running Rule-based Manager for Device Events and Files
+  thermald.service              loaded active running Thermal Daemon Service
+  udisks2.service               loaded active running Disk Manager
+  unattended-upgrades.service   loaded active running Unattended Upgrades Shutdown
+  upower.service                loaded active running Daemon for power management
+  user@1000.service             loaded active running User Manager for UID 1000
+  wpa_supplicant.service        loaded active running WPA supplicant
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+32 loaded units listed.
+
+--- Enabled System Services ---
+UNIT FILE                              STATE   PRESET
+accounts-daemon.service                enabled enabled
+anacron.service                        enabled enabled
+apparmor.service                       enabled enabled
+apport.service                         enabled enabled
+avahi-daemon.service                   enabled enabled
+bluetooth.service                      enabled enabled
+cloud-config.service                   enabled enabled
+cloud-final.service                    enabled enabled
+cloud-init-local.service               enabled enabled
+cloud-init.service                     enabled enabled
+console-setup.service                  enabled enabled
+cron.service                           enabled enabled
+cups-browsed.service                   enabled enabled
+cups.service                           enabled enabled
+dmesg.service                          enabled enabled
+e2scrub_reap.service                   enabled enabled
+getty@.service                         enabled enabled
+gnome-remote-desktop.service           enabled enabled
+gpu-manager.service                    enabled enabled
+grub-common.service                    enabled enabled
+grub-initrd-fallback.service           enabled enabled
+kerneloops.service                     enabled enabled
+keyboard-setup.service                 enabled enabled
+ModemManager.service                   enabled enabled
+networkd-dispatcher.service            enabled enabled
+NetworkManager-dispatcher.service      enabled enabled
+NetworkManager-wait-online.service     enabled enabled
+NetworkManager.service                 enabled enabled
+openvpn.service                        enabled enabled
+power-profiles-daemon.service          enabled enabled
+qemu-kvm.service                       enabled enabled
+rsyslog.service                        enabled enabled
+secureboot-db.service                  enabled enabled
+setvtrgb.service                       enabled enabled
+snapd.apparmor.service                 enabled enabled
+snapd.autoimport.service               enabled enabled
+snapd.core-fixup.service               enabled enabled
+snapd.recovery-chooser-trigger.service enabled enabled
+snapd.seeded.service                   enabled enabled
+snapd.service                          enabled enabled
+snapd.system-shutdown.service          enabled enabled
+ssl-cert.service                       enabled enabled
+sssd.service                           enabled enabled
+switcheroo-control.service             enabled enabled
+sysstat.service                        enabled enabled
+systemd-oomd.service                   enabled enabled
+systemd-pstore.service                 enabled enabled
+systemd-resolved.service               enabled enabled
+systemd-timesyncd.service              enabled enabled
+thermald.service                       enabled enabled
+ua-reboot-cmds.service                 enabled enabled
+ubuntu-advantage.service               enabled enabled
+udisks2.service                        enabled enabled
+ufw.service                            enabled enabled
+unattended-upgrades.service            enabled enabled
+wpa_supplicant.service                 enabled enabled
+
+56 unit files listed.
+
+--- Running User Services ---
+  UNIT                                                             LOAD   ACTIVE SUB     DESCRIPTION
+  dbus.service                                                     loaded active running D-Bus User Message Bus
+  dconf.service                                                    loaded active running User preferences database
+  evolution-addressbook-factory.service                            loaded active running Evolution address book service
+  evolution-calendar-factory.service                               loaded active running Evolution calendar service
+  evolution-source-registry.service                                loaded active running Evolution source registry
+  filter-chain.service                                             loaded active running PipeWire filter chain daemon
+  gcr-ssh-agent.service                                            loaded active running GCR ssh-agent wrapper
+  gnome-keyring-daemon.service                                     loaded active running GNOME Keyring daemon
+  gnome-session-manager@ubuntu.service                             loaded active running GNOME Session Manager (session: ubuntu)
+  gnome-session-monitor.service                                    loaded active running Monitor Session leader for GNOME Session
+  gnome-terminal-server.service                                    loaded active running GNOME Terminal Server
+  gvfs-afc-volume-monitor.service                                  loaded active running Virtual filesystem service - Apple File Conduit monitor
+  gvfs-daemon.service                                              loaded active running Virtual filesystem service
+  gvfs-goa-volume-monitor.service                                  loaded active running Virtual filesystem service - GNOME Online Accounts monitor
+  gvfs-gphoto2-volume-monitor.service                              loaded active running Virtual filesystem service - digital camera monitor
+  gvfs-metadata.service                                            loaded active running Virtual filesystem metadata service
+  gvfs-mtp-volume-monitor.service                                  loaded active running Virtual filesystem service - Media Transfer Protocol monitor
+  gvfs-udisks2-volume-monitor.service                              loaded active running Virtual filesystem service - disk device monitor
+  obex.service                                                     loaded active running Bluetooth OBEX service
+  org.freedesktop.IBus.session.GNOME.service                       loaded active running IBus Daemon for GNOME
+  org.gnome.SettingsDaemon.A11ySettings.service                    loaded active running GNOME accessibility service
+  org.gnome.SettingsDaemon.Color.service                           loaded active running GNOME color management service
+  org.gnome.SettingsDaemon.Datetime.service                        loaded active running GNOME date & time service
+  org.gnome.SettingsDaemon.Housekeeping.service                    loaded active running GNOME maintenance of expirable data service
+  org.gnome.SettingsDaemon.Keyboard.service                        loaded active running GNOME keyboard configuration service
+  org.gnome.SettingsDaemon.MediaKeys.service                       loaded active running GNOME keyboard shortcuts service
+  org.gnome.SettingsDaemon.Power.service                           loaded active running GNOME power management service
+  org.gnome.SettingsDaemon.PrintNotifications.service              loaded active running GNOME printer notifications service
+  org.gnome.SettingsDaemon.Rfkill.service                          loaded active running GNOME RFKill support service
+  org.gnome.SettingsDaemon.ScreensaverProxy.service                loaded active running GNOME FreeDesktop screensaver service
+  org.gnome.SettingsDaemon.Sharing.service                         loaded active running GNOME file sharing service
+  org.gnome.SettingsDaemon.Smartcard.service                       loaded active running GNOME smartcard service
+  org.gnome.SettingsDaemon.Sound.service                           loaded active running GNOME sound sample caching service
+  org.gnome.SettingsDaemon.Wacom.service                           loaded active running GNOME Wacom tablet support service
+  org.gnome.SettingsDaemon.XSettings.service                       loaded active running GNOME XSettings service
+  org.gnome.Shell@wayland.service                                  loaded active running GNOME Shell on Wayland
+  pipewire-pulse.service                                           loaded active running PipeWire PulseAudio
+  pipewire.service                                                 loaded active running PipeWire Multimedia Service
+  snap.snapd-desktop-integration.snapd-desktop-integration.service loaded active running Service for snap application snapd-desktop-integration.snapd-desktop-integration
+  speech-dispatcher.service                                        loaded active running Common interface to speech synthesizers
+  tracker-miner-fs-3.service                                       loaded active running Tracker file system data miner
+  wireplumber.service                                              loaded active running Multimedia Service Session Manager
+  xdg-desktop-portal-gnome.service                                 loaded active running Portal service (GNOME implementation)
+  xdg-desktop-portal-gtk.service                                   loaded active running Portal service (GTK/GNOME implementation)
+  xdg-desktop-portal.service                                       loaded active running Portal service
+  xdg-document-portal.service                                      loaded active running flatpak document portal service
+  xdg-permission-store.service                                     loaded active running sandboxed app permission store
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+47 loaded units listed.
+
+--- Specific Services (cups, cron, atd) ---
+UNIT FILE    STATE   PRESET
+cron.service enabled enabled
+cups.service enabled enabled
+
+2 unit files listed.
+
+--- Listening TCP/UDP Sockets (ss -tuln) ---
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*          
+udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*          
+udp   UNCONN 0      0            0.0.0.0:46797      0.0.0.0:*          
+udp   UNCONN 0      0         127.0.0.54:53         0.0.0.0:*          
+udp   UNCONN 0      0      127.0.0.53%lo:53         0.0.0.0:*          
+udp   UNCONN 0      0            0.0.0.0:42907      0.0.0.0:*          
+udp   UNCONN 0      0               [::]:5353          [::]:*          
+udp   UNCONN 0      0               [::]:49990         [::]:*          
+tcp   LISTEN 0      511        127.0.0.1:36671      0.0.0.0:*          
+tcp   LISTEN 0      4096       127.0.0.1:43473      0.0.0.0:*          
+tcp   LISTEN 0      4096       127.0.0.1:631        0.0.0.0:*          
+tcp   LISTEN 0      511        127.0.0.1:38307      0.0.0.0:*          
+tcp   LISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*          
+tcp   LISTEN 0      4096      127.0.0.54:53         0.0.0.0:*          
+tcp   LISTEN 0      4096       127.0.0.1:45949      0.0.0.0:*          
+tcp   LISTEN 0      4096           [::1]:631           [::]:*          

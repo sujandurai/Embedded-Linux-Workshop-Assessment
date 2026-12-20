@@ -1,0 +1,48 @@
+==========================================
+File Permissions & Security Audit
+Host: sujan-Victus-by-HP-Gaming-Laptop-15-fa1xxx
+User: sujan
+Date: 2026-12-20T21:41:01+05:30
+==========================================
+
+--- 1. Current User Identity & Umask ---
+uid=1000(sujan) gid=1000(sujan) groups=1000(sujan),4(adm),20(dialout),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),114(lpadmin)
+umask: 0002
+
+--- 2. Home Directory Permissions ---
+drwxr-x--- 47 sujan sujan 4096 Dec 20 13:42 /home/sujan
+700 sujan:sujan /home/sujan/.ssh
+
+--- 3. Critical Account File Permissions ---
+644 root:root /etc/passwd
+644 root:root /etc/group
+640 root:shadow /etc/shadow
+640 root:shadow /etc/gshadow
+440 root:root /etc/sudoers
+
+--- 4. Default Password Ageing (/etc/login.defs) ---
+PASS_MAX_DAYS	99999
+PASS_MIN_DAYS	0
+PASS_WARN_AGE	7
+
+--- 5. Sample SUID Binaries in /usr/bin (max 20) ---
+/usr/bin/chfn
+/usr/bin/chsh
+/usr/bin/fusermount3
+/usr/bin/gpasswd
+/usr/bin/mount
+/usr/bin/newgrp
+/usr/bin/passwd
+/usr/bin/pkexec
+/usr/bin/su
+/usr/bin/sudo
+/usr/bin/umount
+
+--- 6. World-Writable Directories in /tmp (max 10) ---
+/tmp
+/tmp/.font-unix
+/tmp/.ICE-unix
+/tmp/.X11-unix
+/tmp/.XIM-unix
+
+Audit complete (read-only).
