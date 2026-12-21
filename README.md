@@ -5,6 +5,8 @@ Practical work and automation scripts covering the Five-Day Embedded Linux Works
 
 Each day folder includes documentation, step-by-step commands, runnable scripts where applicable, and an `output/screenshots/` directory for your own terminal captures.
 
+A formatted Word report summarizing all five days (with screenshot placeholders ready to fill in) is available here: [`Embedded_Linux_Workshop_Assessment_sujandurai.docx`](./Embedded_Linux_Workshop_Assessment_sujandurai.docx).
+
 ## Topics Covered
 
 ### [Day 1 – User and Group Management](./Day-1_User-Group-Management/README.md)
@@ -65,6 +67,7 @@ Embedded-Linux-Workshop-Assessment-sujandurai/
 │   └── output/
 │       ├── security_audit_report.txt
 │       └── screenshots/
+├── Embedded_Linux_Workshop_Assessment_sujandurai.docx
 └── README.md
 ```
 
