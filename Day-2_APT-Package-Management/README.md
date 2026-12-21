@@ -20,12 +20,7 @@ Practice inspecting, installing, auditing, and removing Debian packages on Ubunt
 ## Files
 - [`commands.txt`](./commands.txt) – Complete list of commands for Tasks 1–7.
 
-## Screenshots to Capture (`output/screenshots/`)
-Run each command on your own machine and capture screenshots:
-- `01_package_status.png` – `dpkg -s tree`
-- `02_apt_install.png` – `sudo apt install tree`
-- `03_apt_show.png` – `apt show tree`
-- `04_apt_policy.png` – `apt policy tree`
-- `05_dpkg_files.png` – `dpkg -L tree`
-- `06_file_ownership.png` – `dpkg -S /usr/bin/tree` and `tree --version`
-- `07_package_removal.png` – `sudo apt remove tree` and post-removal verification
+## Screenshots (`output/screenshots/`)
+- [`01_package_status_and_update.png`](./output/screenshots/01_package_status_and_update.png) – `dpkg -s tree` and `sudo apt update`
+- [`02_apt_show_policy_dpkg_files.png`](./output/screenshots/02_apt_show_policy_dpkg_files.png) – `apt show tree`, `apt policy tree`, `dpkg -L tree`, `dpkg -S /usr/bin/tree`, and `tree --version`
+- [`03_package_removal_verification.png`](./output/screenshots/03_package_removal_verification.png) – `sudo apt remove -y tree`, `hash -r`, and `dpkg -s tree` removal confirmation
